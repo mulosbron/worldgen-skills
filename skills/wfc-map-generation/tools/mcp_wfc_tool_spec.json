@@ -1,0 +1,65 @@
+{
+  "name": "wfc-map-generation-tools",
+  "version": "1.0.0",
+  "description": "MCP-compatible tool definitions for two-pass Wave Function Collapse (WFC) map generation, ruleset validation, and debug inspection.",
+  "tools": [
+    {
+      "name": "wfc_generate_village",
+      "description": "Generate a deterministic two-pass Wave Function Collapse pixel-art village map (layout + detail pass) and return ASCII/JSON/PNG outputs.",
+      "command": "python3 tools/wfc_cli.py generate --seed {seed} --width {width} --height {height}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "seed": { "type": "integer", "default": 1, "description": "Deterministic Park-Miller RNG seed." },
+          "width": { "type": "integer", "default": 8, "minimum": 3, "description": "Layout grid width in 32 px cells." },
+          "height": { "type": "integer", "default": 6, "minimum": 3, "description": "Layout grid height in 32 px cells." },
+          "no_details": { "type": "boolean", "default": false, "description": "Skip Pass 2 detail generation." },
+          "png": { "type": "string", "description": "Optional output path for colored-shape PNG preview." },
+          "json": { "type": "string", "description": "Optional output path for structured JSON map export." }
+        },
+        "required": ["seed"]
+      }
+    },
+    {
+      "name": "wfc_benchmark_seeds",
+      "description": "Run batch seeds to measure contradiction rates, solve time, and per-module placement histograms to catch rules that silently never fire.",
+      "command": "python3 tools/wfc_cli.py benchmark --seeds {seeds} --detail-seeds {detail_seeds}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "seeds": { "type": "integer", "default": 200, "minimum": 1 },
+          "detail_seeds": { "type": "integer", "default": 12, "minimum": 0 },
+          "width": { "type": "integer", "default": 8 },
+          "height": { "type": "integer", "default": 6 }
+        }
+      }
+    },
+    {
+      "name": "wfc_debug_entropy_steps",
+      "description": "Inspect the remaining candidate module count per cell after each collapse step to verify constraint propagation.",
+      "command": "python3 tools/wfc_cli.py debug-steps --seed {seed} --steps {steps}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "seed": { "type": "integer", "default": 1 },
+          "steps": { "type": "integer", "default": 5, "minimum": 0 }
+        }
+      }
+    },
+    {
+      "name": "wfc_validate_ruleset",
+      "description": "Validate any custom WFC JSON ruleset for socket symmetry, 62-module bitmask limit, contradiction rate, and unreachable modules.",
+      "command": "python3 tools/validate_ruleset.py {ruleset} --width {width} --height {height} --seeds {seeds}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ruleset": { "type": "string", "description": "Path to JSON ruleset file." },
+          "width": { "type": "integer", "default": 8 },
+          "height": { "type": "integer", "default": 6 },
+          "seeds": { "type": "integer", "default": 100 }
+        },
+        "required": ["ruleset"]
+      }
+    }
+  ]
+}

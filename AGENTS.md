@@ -18,6 +18,8 @@ Your goal is to design and implement a complete procedural world generation syst
 | `skills/worldgen-autotiling/SKILL.md` | Tile-based 2D games (Godot 4 Wang/Blob terrain sets, bitmasks, layered tilemaps, marching squares). | `worldgen/autotiling-results.md` |
 | `skills/worldgen-presentation/SKILL.md` | World map, reveal/fog-of-war, water systems, isometric depth-perception fixes, and dev tuning overlays. | `worldgen/presentation-results.md` |
 | `skills/worldgen-report/SKILL.md` | Consolidating all results into the final pipeline, parameter cheat sheet, and phased build plan. | `worldgen/final-report.md` |
+| `skills/pcg-algorithms/SKILL.md` | Engine-agnostic PCG algorithms & math patterns (Godot, Unity, Unreal, GameMaker, Web/JS, C++): Spelunky random-walker chunks, MST physics dungeons, cellular automata, shader biomes/rivers, concentric infinite sectors with delta persistence, and composable weapon modifiers. | _(engine-agnostic reference alongside sites, biomes, caves, terrain, presentation)_ |
+| `skills/wfc-map-generation/SKILL.md` | Wave Function Collapse tile/village maps: ruleset designer, solver (Python / Godot 4 / Unity C#), contradiction-free validator, debug renders. | `worldgen/wfc-results.md` |
 
 ---
 

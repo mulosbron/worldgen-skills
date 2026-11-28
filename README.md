@@ -36,8 +36,10 @@ Agents that read `AGENTS.md` pick up the skill table and load individual skills 
 | `skills/worldgen-scatter/` | Weighted tiles, object/vegetation rules, population phase ordering, context mobs |
 | `skills/worldgen-sites/` | Jittered grid sampling, Wave Function Collapse, room stitching, structure rings |
 | `skills/worldgen-autotiling/` | Wang/Blob terrain sets, bitmasks, layered tilemaps, batched terrain connects |
+| `skills/wfc-map-generation/` | Wave Function Collapse maps (two-pass village layout + detail rules, ruleset validator, `tools/wfc_cli.py`) |
 | `skills/worldgen-presentation/` | World map, reveal/fog systems, water, depth-perception fixes, generation blending |
 | `skills/worldgen-report/` | Consolidated pipeline, parameter cheat sheet, phased build plan |
+| `skills/pcg-algorithms/` | Engine-agnostic PCG reference (random walker, MST dungeons, CA caverns, shader biomes/rivers, concentric infinite sectors, composable modifiers) |
 
 ## Usage
 
@@ -80,5 +82,6 @@ worldgen-skills/
     ├── worldgen-sites/SKILL.md
     ├── worldgen-autotiling/SKILL.md
     ├── worldgen-presentation/SKILL.md
-    └── worldgen-report/SKILL.md
+    ├── worldgen-report/SKILL.md
+    └── pcg-algorithms/SKILL.md
 ```

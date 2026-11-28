@@ -1,0 +1,40 @@
+{
+  "name": "village_detail_pass2",
+  "description": "Pass 2 detail ruleset (32x24 spots of 8 px, 4x4 per layout cell): fences, flowers, mushrooms, tufts, pebbles, bushes, empty.",
+  "grid": {
+    "spots_per_layout_cell": 4,
+    "spot_px": 8
+  },
+  "noise": 0.3,
+  "edge_socket": "n",
+  "context_rules": {
+    "house_or_tree_cells": "empty only",
+    "overhang_row_above_house_or_tree": "empty and pebbles only (roof/crown overhangs this row)",
+    "pebble": "dirt spots only (weight 0.18)",
+    "flower": "grass within 1 spot (Chebyshev radius 1) of a house, not overhang (weight 2.2)",
+    "bush": "grass within 1 spot of a tree, not overhang (weight 0.7)",
+    "mushroom": "grass within 1 spot of a tree, not overhang (weight 0.1)",
+    "tuft": "grass adjacent (4-way) to dirt (weight 1.6) or open grass (weight 0.15), not overhang",
+    "fence": "grass with dirt directly above or below and house within 3 spots, not overhang (weight 1.2 each; runs are 4, 6, 8... spots long)"
+  },
+  "fit_pairs": [
+    ["n", "n"],
+    ["n", "f"],
+    ["a1", "a2"],
+    ["b1", "b2"],
+    ["c1", "a2"],
+    ["c1", "c2"]
+  ],
+  "modules": [
+    { "id": "empty", "kind": "empty", "sockets": ["n", "n", "n", "n"], "weight": 2.6 },
+    { "id": "fence_left", "kind": "fence", "sockets": ["f", "a1", "f", "n"], "weight": 1.2 },
+    { "id": "fence_mid1", "kind": "fence", "sockets": ["f", "b1", "f", "a2"], "weight": 1.2 },
+    { "id": "fence_mid2", "kind": "fence", "sockets": ["f", "c1", "f", "b2"], "weight": 1.2 },
+    { "id": "fence_right", "kind": "fence", "sockets": ["f", "n", "f", "c2"], "weight": 1.2 },
+    { "id": "flower", "kind": "flower", "sockets": ["n", "n", "n", "n"], "weight": 2.2 },
+    { "id": "mushroom", "kind": "mushroom", "sockets": ["n", "n", "n", "n"], "weight": 0.1 },
+    { "id": "tuft", "kind": "tuft", "sockets": ["n", "n", "n", "n"], "weight": 0.15 },
+    { "id": "pebble", "kind": "pebble", "sockets": ["n", "n", "n", "n"], "weight": 0.18 },
+    { "id": "bush", "kind": "bush", "sockets": ["n", "n", "n", "n"], "weight": 0.7 }
+  ]
+}

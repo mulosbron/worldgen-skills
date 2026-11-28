@@ -1,0 +1,39 @@
+{
+  "name": "village_layout_pass1",
+  "description": "Pass 1 layout ruleset (8x6 cells of 32 px): 11 road pieces (2, 3, or 4 connections, no dead ends), house, tree, grass.",
+  "grid": {
+    "default_width": 8,
+    "default_height": 6,
+    "cell_px": 32
+  },
+  "noise": 0.05,
+  "edge_socket": null,
+  "unary_rules": [
+    "Ban 'house' on bottom row (y == height - 1) so doors never face the map edge.",
+    "Force first pick to 'house' in one of the 4 center cells."
+  ],
+  "fit_pairs": [
+    ["R", "R"],
+    ["s", "G"],
+    ["s", "s"],
+    ["G", "G"],
+    ["s", "D"],
+    ["D", "R"]
+  ],
+  "modules": [
+    { "id": "road_NE", "kind": "road", "conn": [0, 1], "sockets": ["R", "R", "s", "s"], "weight": 0.21 },
+    { "id": "road_NS", "kind": "road", "conn": [0, 2], "sockets": ["R", "s", "R", "s"], "weight": 0.42 },
+    { "id": "road_NW", "kind": "road", "conn": [0, 3], "sockets": ["R", "s", "s", "R"], "weight": 0.21 },
+    { "id": "road_ES", "kind": "road", "conn": [1, 2], "sockets": ["s", "R", "R", "s"], "weight": 0.21 },
+    { "id": "road_EW", "kind": "road", "conn": [1, 3], "sockets": ["s", "R", "s", "R"], "weight": 0.42 },
+    { "id": "road_SW", "kind": "road", "conn": [2, 3], "sockets": ["s", "s", "R", "R"], "weight": 0.21 },
+    { "id": "road_NES", "kind": "road", "conn": [0, 1, 2], "sockets": ["R", "R", "R", "s"], "weight": 0.09 },
+    { "id": "road_NEW", "kind": "road", "conn": [0, 1, 3], "sockets": ["R", "R", "s", "R"], "weight": 0.09 },
+    { "id": "road_NSW", "kind": "road", "conn": [0, 2, 3], "sockets": ["R", "s", "R", "R"], "weight": 0.09 },
+    { "id": "road_ESW", "kind": "road", "conn": [1, 2, 3], "sockets": ["s", "R", "R", "R"], "weight": 0.09 },
+    { "id": "road_NESW", "kind": "road", "conn": [0, 1, 2, 3], "sockets": ["R", "R", "R", "R"], "weight": 0.024 },
+    { "id": "house", "kind": "house", "conn": [], "sockets": ["G", "G", "D", "G"], "weight": 1.6 },
+    { "id": "tree", "kind": "tree", "conn": [], "sockets": ["G", "G", "G", "G"], "weight": 1.4 },
+    { "id": "grass", "kind": "grass", "conn": [], "sockets": ["G", "G", "G", "G"], "weight": 2.2 }
+  ]
+}
