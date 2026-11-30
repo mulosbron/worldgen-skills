@@ -1,0 +1,129 @@
+{
+  "world_name": "Valoria Sample Realm",
+  "scale": {
+    "type": "regional",
+    "miles_per_unit": 10,
+    "width_units": 40,
+    "height_units": 30
+  },
+  "diegetic_cartography": {
+    "in_world_maker": "Royal Navigators' Guild",
+    "orientation_top": "East",
+    "tech_era": "Late Medieval / Early Renaissance",
+    "intentional_magic_exceptions": [
+      "The northern Crystal Peak is an isolated mountain because it is a magical monument."
+    ]
+  },
+  "mountains": [
+    {
+      "name": "Iron Ridge Range",
+      "type": "range",
+      "origin": "tectonic_subduction",
+      "has_foothills": true,
+      "windward_biome": "temperate_broadleaf_forest",
+      "leeward_biome": "dry_cold_steppe"
+    },
+    {
+      "name": "Crystal Peak",
+      "type": "lonely",
+      "origin": "magical",
+      "has_foothills": false,
+      "windward_biome": "tundra",
+      "leeward_biome": "tundra"
+    },
+    {
+      "name": "Nameless Lone Hill",
+      "type": "lonely",
+      "origin": "natural",
+      "has_foothills": false,
+      "windward_biome": "temperate_broadleaf_forest",
+      "leeward_biome": "temperate_broadleaf_forest"
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Silver River",
+      "source": "Iron Ridge Range",
+      "mouth": "Eastern Sea",
+      "splits_downstream": false,
+      "is_delta": false,
+      "coast_to_coast": false,
+      "flows_downhill": true
+    },
+    {
+      "name": "Forked Creek",
+      "source": "Iron Ridge Range",
+      "mouth": "Western Gulf",
+      "splits_downstream": true,
+      "is_delta": false,
+      "coast_to_coast": false,
+      "flows_downhill": true
+    },
+    {
+      "name": "Coast-to-Coast Channel",
+      "source": "Western Ocean",
+      "mouth": "Eastern Sea",
+      "splits_downstream": false,
+      "is_delta": false,
+      "coast_to_coast": true,
+      "flows_downhill": true
+    }
+  ],
+  "lakes": [
+    {
+      "name": "Mirror Lake",
+      "outflow_rivers": 1,
+      "is_endorheic": false
+    },
+    {
+      "name": "Twin-Outflow Lake",
+      "outflow_rivers": 2,
+      "is_endorheic": false
+    },
+    {
+      "name": "Salt Hollow",
+      "outflow_rivers": 0,
+      "is_endorheic": true
+    }
+  ],
+  "climate_transitions": [
+    {
+      "region_a": "Northern Glacier",
+      "zone_a": "polar",
+      "region_b": "Red Desert",
+      "zone_b": "tropical_arid",
+      "adjacent": true,
+      "magical_reason": false
+    },
+    {
+      "region_a": "Green Valley",
+      "zone_a": "temperate",
+      "region_b": "Southern Maquis",
+      "zone_b": "subtropical",
+      "adjacent": true,
+      "magical_reason": false
+    }
+  ],
+  "settlements": [
+    {
+      "name": "Bayhaven",
+      "is_port": true,
+      "near_water": true,
+      "sheltered_bay": true,
+      "deep_water": true,
+      "ice_free": true,
+      "has_support_network": true,
+      "reason": "Sheltered deep bay and river-mouth trade hub"
+    },
+    {
+      "name": "Storm Cape Harbor",
+      "is_port": true,
+      "near_water": true,
+      "sheltered_bay": false,
+      "deep_water": false,
+      "ice_free": false,
+      "has_support_network": false,
+      "reason": ""
+    }
+  ]
+}

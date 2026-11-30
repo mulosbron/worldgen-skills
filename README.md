@@ -37,6 +37,9 @@ Agents that read `AGENTS.md` pick up the skill table and load individual skills 
 | `skills/worldgen-sites/` | Jittered grid sampling, Wave Function Collapse, room stitching, structure rings |
 | `skills/worldgen-autotiling/` | Wang/Blob terrain sets, bitmasks, layered tilemaps, batched terrain connects |
 | `skills/wfc-map-generation/` | Wave Function Collapse maps (two-pass village layout + detail rules, ruleset validator, `tools/wfc_cli.py`) |
+| `skills/plate-tectonics-worlds/` | Tectonically grounded planets and continents: plates and boundary landforms, triple junction validator, fractal coasts, wind belts and gyres, mountain settlements, procedural planet generator (5 sub-skills, Python CLIs). |
+| `skills/planetary-climate/` | Planetary climate: rivers, seasonal ocean currents, prevailing winds, Koppen zones, biomes and ecology, map audit (6 sub-skills, `tools/world_climate_cli.py`). |
+| `skills/map-design-relief/` | Hand-made world/regional maps: 7-level workflow, hydrology and relief rules, realism validator, travel scale, port scoring, diegetic cartography, Krita atlas (6 sub-skills, Python CLIs). |
 | `skills/worldgen-presentation/` | World map, reveal/fog systems, water, depth-perception fixes, generation blending |
 | `skills/worldgen-report/` | Consolidated pipeline, parameter cheat sheet, phased build plan |
 | `skills/pcg-algorithms/` | Engine-agnostic PCG reference (random walker, MST dungeons, CA caverns, shader biomes/rivers, concentric infinite sectors, composable modifiers) |
@@ -83,5 +86,9 @@ worldgen-skills/
     ├── worldgen-autotiling/SKILL.md
     ├── worldgen-presentation/SKILL.md
     ├── worldgen-report/SKILL.md
-    └── pcg-algorithms/SKILL.md
+    ├── pcg-algorithms/SKILL.md
+    ├── wfc-map-generation/SKILL.md
+    ├── plate-tectonics-worlds/SKILL.md
+    ├── planetary-climate/SKILL.md
+    └── map-design-relief/SKILL.md
 ```

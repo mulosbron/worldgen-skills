@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "resolution": [
+    640,
+    320
+  ],
+  "major_plates": 8,
+  "minor_plates_spawned": 10,
+  "total_plates": 18,
+  "continental_plates": 5,
+  "oceanic_plates": 13,
+  "actual_ocean_ratio": 0.7,
+  "sea_ice_ratio": 0.0294,
+  "axial_tilt_deg": 23.5,
+  "solar_strength": 1.0,
+  "biome_percentages": {
+    "Deep Ocean": 62.9,
+    "Continental Shelf": 4.16,
+    "Polar Ice": 8.0,
+    "Tundra": 2.31,
+    "Taiga": 4.02,
+    "Steppe": 0.88,
+    "Temperate Forest": 4.83,
+    "Desert": 6.35,
+    "Savanna": 2.65,
+    "Tropical Rainforest": 3.9,
+    "High Mountain Peak": 0.0
+  }
+}

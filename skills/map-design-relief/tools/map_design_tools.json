@@ -1,0 +1,198 @@
+{
+  "skillset": "map-design-relief",
+  "version": "1.0.0",
+  "description": "Runnable tool definitions for map design rules, hydrology, tectonics, climate/biomes, settlements, and Krita physical relief workflows.",
+  "tools": [
+    {
+      "name": "validate_map_realism",
+      "script": "scripts/map_realism_validator.py",
+      "description": "Audits and scores a JSON map specification against the 11 map rules, the 7-level workflow, and hydrology, tectonics, climate, and port criteria.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "input_json": {
+            "type": "string",
+            "description": "Path to the map specification JSON file"
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "default": "markdown"
+          }
+        },
+        "required": [
+          "input_json"
+        ]
+      }
+    },
+    {
+      "name": "calculate_map_scale",
+      "script": "scripts/scale_and_travel_calculator.py",
+      "description": "Calculates map scale (world/regional/battle), real-world area comparisons, and travel times on foot, on horseback, by wagon, and by ship.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "width_units": {
+            "type": "number",
+            "description": "Map width (number of squares or hexes)"
+          },
+          "height_units": {
+            "type": "number",
+            "description": "Map height (number of squares or hexes)"
+          },
+          "miles_per_unit": {
+            "type": "number",
+            "description": "Miles per unit (for example 10)"
+          },
+          "distance_miles": {
+            "type": "number",
+            "description": "Distance between two points (miles)"
+          },
+          "scale_type": {
+            "type": "string",
+            "enum": [
+              "world",
+              "regional",
+              "battle"
+            ],
+            "default": "regional"
+          }
+        },
+        "required": [
+          "width_units",
+          "height_units",
+          "miles_per_unit"
+        ]
+      }
+    },
+    {
+      "name": "predict_biome_matrix",
+      "script": "scripts/biome_and_rainshadow_engine.py",
+      "description": "Estimates temperature, moisture, biome, and the East-West diffusion note from latitude, elevation, hemisphere, coast distance, and windward/leeward position relative to mountains.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "latitude": {
+            "type": "number",
+            "description": "Latitude (-90 to +90)"
+          },
+          "elevation_m": {
+            "type": "number",
+            "description": "Elevation above sea level (meters)",
+            "default": 200
+          },
+          "coast_distance_km": {
+            "type": "number",
+            "description": "Distance to the ocean (km)",
+            "default": 150
+          },
+          "mountain_side": {
+            "type": "string",
+            "enum": [
+              "none",
+              "windward",
+              "leeward"
+            ],
+            "default": "none"
+          }
+        },
+        "required": [
+          "latitude"
+        ]
+      }
+    },
+    {
+      "name": "score_settlement_location",
+      "script": "scripts/settlement_and_port_scorer.py",
+      "description": "Scores a candidate city or port site out of 100 on water access, shelter, depth, ice-free status, trade, chokepoint, and resource criteria.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "is_port": {
+            "type": "boolean",
+            "default": false
+          },
+          "has_fresh_water": {
+            "type": "boolean",
+            "default": true
+          },
+          "sheltered_bay": {
+            "type": "boolean",
+            "default": false
+          },
+          "deep_water_no_reefs": {
+            "type": "boolean",
+            "default": false
+          },
+          "ice_free_year_round": {
+            "type": "boolean",
+            "default": true
+          },
+          "on_trade_route": {
+            "type": "boolean",
+            "default": false
+          },
+          "is_chokepoint": {
+            "type": "boolean",
+            "default": false
+          },
+          "has_resources": {
+            "type": "boolean",
+            "default": false
+          },
+          "has_agricultural_hinterland": {
+            "type": "boolean",
+            "default": true
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    },
+    {
+      "name": "generate_krita_atlas_assets",
+      "script": "scripts/krita_atlas_palette_generator.py",
+      "description": "Generates a Krita .gpl color palette and a PNG color reference card.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "output_dir": {
+            "type": "string",
+            "description": "Output directory"
+          }
+        },
+        "required": [
+          "output_dir"
+        ]
+      }
+    },
+    {
+      "name": "generate_relief_prototype",
+      "script": "scripts/relief_elevation_visualizer.py",
+      "description": "Generates a sample physical atlas PNG with hypsometric relief, continental shelf, rain shadow, and downhill converging rivers.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "output_png": {
+            "type": "string",
+            "description": "Output PNG path"
+          },
+          "seed": {
+            "type": "integer",
+            "default": 42
+          }
+        },
+        "required": [
+          "output_png"
+        ]
+      }
+    }
+  ]
+}

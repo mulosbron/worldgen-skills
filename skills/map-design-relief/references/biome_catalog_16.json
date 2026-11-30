@@ -1,0 +1,414 @@
+[
+  {
+    "id": "polar_desert",
+    "name": "Polar Desert",
+    "temp_c": [
+      -50,
+      -10
+    ],
+    "precip_mm": [
+      0,
+      250
+    ],
+    "latitude_deg": [
+      70,
+      90
+    ],
+    "elevation_m": [
+      0,
+      4000
+    ],
+    "features": "Ice sheets, extremely dry and freezing conditions, almost no precipitation.",
+    "real_analogs": [
+      "Interior Antarctica",
+      "High Arctic"
+    ]
+  },
+  {
+    "id": "tundra",
+    "name": "Tundra",
+    "temp_c": [
+      -30,
+      5
+    ],
+    "precip_mm": [
+      150,
+      350
+    ],
+    "latitude_deg": [
+      60,
+      75
+    ],
+    "elevation_m": [
+      0,
+      1000
+    ],
+    "features": "Cold-desert character, low precipitation, permafrost, moss and lichen.",
+    "real_analogs": [
+      "Northern Siberia",
+      "Northern Canada"
+    ]
+  },
+  {
+    "id": "alpine_tundra",
+    "name": "Alpine Tundra",
+    "temp_c": [
+      -20,
+      8
+    ],
+    "precip_mm": [
+      200,
+      800
+    ],
+    "latitude_deg": [
+      0,
+      70
+    ],
+    "elevation_m": [
+      3000,
+      8000
+    ],
+    "features": "Above the tree line at high altitude: rocky, strong winds, winter snow and dwarf shrubs in summer.",
+    "real_analogs": [
+      "Himalayan peaks",
+      "High Andes",
+      "Alps"
+    ]
+  },
+  {
+    "id": "taiga",
+    "name": "Taiga / Boreal Forest",
+    "temp_c": [
+      -25,
+      15
+    ],
+    "precip_mm": [
+      300,
+      850
+    ],
+    "latitude_deg": [
+      45,
+      65
+    ],
+    "elevation_m": [
+      0,
+      1500
+    ],
+    "features": "Coniferous pine and spruce forests, freezing winters, post-glacial lakes.",
+    "real_analogs": [
+      "Alaska",
+      "Canada",
+      "Norway",
+      "Siberia"
+    ]
+  },
+  {
+    "id": "montane_forest",
+    "name": "Montane Forest",
+    "temp_c": [
+      -5,
+      18
+    ],
+    "precip_mm": [
+      600,
+      2000
+    ],
+    "latitude_deg": [
+      0,
+      60
+    ],
+    "elevation_m": [
+      1500,
+      3200
+    ],
+    "features": "Forests on mountain slopes; trees grow sparser and shorter with altitude.",
+    "real_analogs": [
+      "Rocky Mountains",
+      "Andean slopes",
+      "Caucasus"
+    ]
+  },
+  {
+    "id": "temperate_broadleaf_forest",
+    "name": "Temperate Broadleaf Forest",
+    "temp_c": [
+      3,
+      23
+    ],
+    "precip_mm": [
+      750,
+      1500
+    ],
+    "latitude_deg": [
+      28,
+      52
+    ],
+    "elevation_m": [
+      0,
+      1200
+    ],
+    "features": "Oak, beech, and birch; four distinct seasons; the classic fantasy literature setting.",
+    "real_analogs": [
+      "England",
+      "Japan",
+      "Central Europe",
+      "Northeastern USA"
+    ]
+  },
+  {
+    "id": "temperate_steppe",
+    "name": "Temperate Steppe",
+    "temp_c": [
+      -15,
+      30
+    ],
+    "precip_mm": [
+      250,
+      500
+    ],
+    "latitude_deg": [
+      35,
+      55
+    ],
+    "elevation_m": [
+      0,
+      1500
+    ],
+    "features": "Open grassland, scorching summers, freezing winters; river networks and nomadic cultures.",
+    "real_analogs": [
+      "Central Asian steppes",
+      "Great Plains (USA)"
+    ]
+  },
+  {
+    "id": "dry_cold_steppe",
+    "name": "Dry / Cold Steppe",
+    "temp_c": [
+      -20,
+      28
+    ],
+    "precip_mm": [
+      150,
+      300
+    ],
+    "latitude_deg": [
+      30,
+      55
+    ],
+    "elevation_m": [
+      500,
+      2500
+    ],
+    "features": "Semi-desert or freezing arid land; common in rain shadows.",
+    "real_analogs": [
+      "Gobi margins",
+      "Patagonian steppe",
+      "Dry parts of Central Anatolia"
+    ]
+  },
+  {
+    "id": "arid_desert",
+    "name": "Arid Desert",
+    "temp_c": [
+      15,
+      48
+    ],
+    "precip_mm": [
+      0,
+      150
+    ],
+    "latitude_deg": [
+      15,
+      35
+    ],
+    "elevation_m": [
+      0,
+      1500
+    ],
+    "features": "Sand and rock deserts, extremely low rainfall, flash-flood risk; caused by the 30th parallel belt or a rain shadow.",
+    "real_analogs": [
+      "Sahara",
+      "Arabian Desert",
+      "Atacama"
+    ]
+  },
+  {
+    "id": "xeric_shrubland",
+    "name": "Xeric Shrubland",
+    "temp_c": [
+      5,
+      38
+    ],
+    "precip_mm": [
+      150,
+      350
+    ],
+    "latitude_deg": [
+      18,
+      40
+    ],
+    "elevation_m": [
+      0,
+      1500
+    ],
+    "features": "Transition belt between desert and grassland; hot days, cold winters, thorny shrubs.",
+    "real_analogs": [
+      "Southwestern USA",
+      "Australian interior transition belt"
+    ]
+  },
+  {
+    "id": "semi_arid_shrubland",
+    "name": "Semi-Arid Shrubland",
+    "temp_c": [
+      8,
+      30
+    ],
+    "precip_mm": [
+      250,
+      500
+    ],
+    "latitude_deg": [
+      25,
+      42
+    ],
+    "elevation_m": [
+      0,
+      1000
+    ],
+    "features": "Shrubs adapted to salty sea air and wind; rich flora blooming in spring.",
+    "real_analogs": [
+      "California coast",
+      "Western Australian coast"
+    ]
+  },
+  {
+    "id": "mediterranean",
+    "name": "Mediterranean Mosaic",
+    "temp_c": [
+      8,
+      30
+    ],
+    "precip_mm": [
+      400,
+      900
+    ],
+    "latitude_deg": [
+      30,
+      44
+    ],
+    "elevation_m": [
+      0,
+      1200
+    ],
+    "features": "Hot dry summers, mild wet winters; a mosaic of forest, maquis, scrub, and grassland.",
+    "real_analogs": [
+      "Mediterranean Basin",
+      "Aegean",
+      "Central Chile",
+      "South African Cape"
+    ]
+  },
+  {
+    "id": "savanna",
+    "name": "Savanna",
+    "temp_c": [
+      18,
+      35
+    ],
+    "precip_mm": [
+      500,
+      1300
+    ],
+    "latitude_deg": [
+      8,
+      25
+    ],
+    "elevation_m": [
+      0,
+      1200
+    ],
+    "features": "Long wet and dry season cycle; dry-season fires prevent conversion to forest.",
+    "real_analogs": [
+      "East Africa (Serengeti)",
+      "Brazilian Cerrado"
+    ]
+  },
+  {
+    "id": "tropical_dry_forest",
+    "name": "Subtropical & Tropical Dry Forest",
+    "temp_c": [
+      20,
+      34
+    ],
+    "precip_mm": [
+      800,
+      1800
+    ],
+    "latitude_deg": [
+      10,
+      26
+    ],
+    "elevation_m": [
+      0,
+      1000
+    ],
+    "features": "Warm all year but with a distinct dry season lasting months; rich deciduous ecosystem.",
+    "real_analogs": [
+      "Interior Indian forests",
+      "Pacific coast of Mexico"
+    ]
+  },
+  {
+    "id": "subtropical_rainforest",
+    "name": "Subtropical Rainforest",
+    "temp_c": [
+      18,
+      30
+    ],
+    "precip_mm": [
+      1500,
+      2500
+    ],
+    "latitude_deg": [
+      15,
+      28
+    ],
+    "elevation_m": [
+      0,
+      1000
+    ],
+    "features": "High-humidity transition belt between tropical dry forest and tropical rainforest.",
+    "real_analogs": [
+      "Southern China",
+      "Eastern Australian coast",
+      "Southern Brazil"
+    ]
+  },
+  {
+    "id": "tropical_rainforest",
+    "name": "Tropical Rainforest",
+    "temp_c": [
+      22,
+      32
+    ],
+    "precip_mm": [
+      2000,
+      10000
+    ],
+    "latitude_deg": [
+      0,
+      15
+    ],
+    "elevation_m": [
+      0,
+      800
+    ],
+    "features": "Hot all year with extreme rainfall (2000-10000 mm); tall canopy and maximum biodiversity.",
+    "real_analogs": [
+      "Amazon Basin",
+      "Congo Basin",
+      "Southeast Asia"
+    ]
+  }
+]

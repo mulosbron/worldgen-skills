@@ -73,3 +73,7 @@ Write to `worldgen/sites-results.md`: per-site-type decisions (placement system 
 - WFC without lowest-entropy selection → frequent contradictions/dead ends. Pick the most-constrained cell each step.
 - Forgetting bounds/terrain validity checks → towns floating in oceans.
 - Generating site interiors into the outdoor map → visual chaos; use world-spaces.
+
+## Related Skills
+
+- Scoring city and port sites: [`../map-design-relief/SKILL.md`](../map-design-relief/SKILL.md).

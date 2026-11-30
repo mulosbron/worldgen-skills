@@ -1,0 +1,69 @@
+{
+  "name": "plate-tectonics-worlds",
+  "version": "1.0.0",
+  "description": "Modular skills, tools, and scripts for plate tectonics, continents, coastlines, mountains, climate/currents, mountain civilizations, and procedural planets.",
+  "language": "en",
+  "skills": [
+    {
+      "name": "plate-tectonics-architect",
+      "path": "plate-tectonics-architect/SKILL.md",
+      "references": [
+        "plate-tectonics-architect/references/boundary-matrix.md"
+      ],
+      "scripts": [
+        "scripts/plate_boundary_classifier.py",
+        "scripts/triple_junction_validator.py",
+        "scripts/d12_tectonic_roller.py"
+      ]
+    },
+    {
+      "name": "continent-coastline-cartographer",
+      "path": "continent-coastline-cartographer/SKILL.md",
+      "references": [
+        "continent-coastline-cartographer/references/cartography-checklist.md"
+      ],
+      "scripts": [
+        "scripts/map_grid_overlay.py"
+      ]
+    },
+    {
+      "name": "climate-winds-currents-engine",
+      "path": "climate-winds-currents-engine/SKILL.md",
+      "references": [
+        "climate-winds-currents-engine/references/wind-gyre-rules.md"
+      ],
+      "scripts": [
+        "scripts/wind_and_gyre_calculator.py"
+      ]
+    },
+    {
+      "name": "mountain-civilizations-designer",
+      "path": "mountain-civilizations-designer/SKILL.md",
+      "references": [
+        "mountain-civilizations-designer/references/settlement-archetypes.md"
+      ],
+      "scripts": [
+        "scripts/mountain_settlement_generator.py"
+      ]
+    },
+    {
+      "name": "procedural-planet-simulator",
+      "path": "procedural-planet-simulator/SKILL.md",
+      "references": [
+        "procedural-planet-simulator/references/pipeline-spec.md"
+      ],
+      "scripts": [
+        "scripts/procedural_planet_gen.py"
+      ]
+    }
+  ],
+  "tools": {
+    "schema_file": "tools/tool_definitions.json",
+    "dispatcher": "tools/mcp_server_stub.py"
+  },
+  "templates": [
+    "assets/templates/world_geology_brief.md",
+    "assets/templates/mountain_settlement_card.md",
+    "assets/templates/sample_plates_graph.json"
+  ]
+}

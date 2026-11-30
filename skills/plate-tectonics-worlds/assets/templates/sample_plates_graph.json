@@ -1,0 +1,31 @@
+{
+  "world_name": "Aethelgard-Sample",
+  "projection": "equirectangular_2_to_1",
+  "plates": [
+    {"id": "P1", "name": "Boreal Continent", "crust": "continental"},
+    {"id": "P2", "name": "Austral Continent", "crust": "continental"},
+    {"id": "P3", "name": "Great Western Ocean", "crust": "oceanic"},
+    {"id": "P4", "name": "Eastern Ocean", "crust": "oceanic"},
+    {"id": "P5", "name": "Northern Microplate", "crust": "oceanic"},
+    {"id": "P6", "name": "Southern Ridge Plate", "crust": "oceanic"}
+  ],
+  "nodes": [
+    {"id": "L1", "x": 0.0, "y": 0.50},
+    {"id": "R1", "x": 1.0, "y": 0.50},
+    {"id": "T1", "x": 0.25, "y": 0.35},
+    {"id": "T2", "x": 0.50, "y": 0.25},
+    {"id": "T3", "x": 0.75, "y": 0.40},
+    {"id": "T4", "x": 0.40, "y": 0.70},
+    {"id": "T5", "x": 0.70, "y": 0.75}
+  ],
+  "edges": [
+    {"from": "L1", "to": "T1", "motion": "transform"},
+    {"from": "T1", "to": "T2", "motion": "convergent"},
+    {"from": "T2", "to": "T3", "motion": "convergent"},
+    {"from": "T3", "to": "R1", "motion": "transform"},
+    {"from": "T1", "to": "T4", "motion": "divergent"},
+    {"from": "T4", "to": "T5", "motion": "divergent"},
+    {"from": "T5", "to": "T3", "motion": "convergent"},
+    {"from": "T2", "to": "T4", "motion": "convergent"}
+  ]
+}

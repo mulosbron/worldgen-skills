@@ -82,3 +82,7 @@ Write to `worldgen/terrain-results.md`: Decisions (profile(s) used + why), the w
 - Forgetting the horizontal deformation pass in side-scrollers → boring wavy ceiling, no cliffs.
 - 3D voxel terrain without cell interpolation → seconds-per-chunk generation times.
 - Sea level set without checking the altitude distribution (print a histogram first).
+
+## Related Skills
+
+- Tectonic plates and planet-scale elevation: [`../plate-tectonics-worlds/SKILL.md`](../plate-tectonics-worlds/SKILL.md).

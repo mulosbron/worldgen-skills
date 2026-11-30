@@ -1,0 +1,94 @@
+{
+  "tool_definitions": [
+    {
+      "name": "worldbuilding_compute_ocean_currents",
+      "description": "Compute seasonal surface ocean current bands, gyre rotations, sea ice extents, and ENSO Walker circulation phases for Earth-like or exotic planets.",
+      "cli_command": "python3 tools/world_climate_cli.py currents",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "spin": { "type": "string", "enum": ["prograde", "retrograde"], "default": "prograde" },
+          "cells": { "type": "integer", "enum": [1, 3, 5, 7], "default": 3 },
+          "season": { "type": "string", "enum": ["summer", "winter"], "default": "summer" },
+          "tilt": { "type": "number", "default": 23.5 },
+          "water_world": { "type": "boolean", "default": false },
+          "tidally_locked": { "type": "boolean", "default": false },
+          "no_enso_basin": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    {
+      "name": "worldbuilding_compute_prevailing_winds",
+      "description": "Compute seasonal pressure centers (ITCZ, subtropical highs, winter continental highs, polar highs), anticyclone spiral directions, fronts, and mountain-ridge wind deflection.",
+      "cli_command": "python3 tools/world_climate_cli.py winds",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "spin": { "type": "string", "enum": ["prograde", "retrograde"], "default": "prograde" },
+          "season": { "type": "string", "enum": ["summer", "winter"], "default": "summer" },
+          "tilt": { "type": "number", "default": 23.5 },
+          "wind_bearing": { "type": "number", "description": "Wind bearing in degrees (0-360)" },
+          "mountain_axis": { "type": "number", "description": "Mountain range axis in degrees (0-360)" }
+        }
+      }
+    },
+    {
+      "name": "worldbuilding_predict_koppen_climate",
+      "description": "Predict Koppen climate code, biome, altitudinal zone, moisture score, and cultural hooks for a specific region.",
+      "cli_command": "python3 tools/world_climate_cli.py koppen",
+      "parameters": {
+        "type": "object",
+        "required": ["lat"],
+        "properties": {
+          "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+          "elevation": { "type": "number", "default": 100.0 },
+          "current": { "type": "string", "enum": ["warm", "cold", "none"], "default": "none" },
+          "wind": { "type": "string", "enum": ["onshore", "offshore", "parallel", "monsoon", "variable"], "default": "onshore" },
+          "rain_shadow": { "type": "boolean", "default": false },
+          "continentality": { "type": "string", "enum": ["coastal", "inland", "thin_continent", "island"], "default": "coastal" },
+          "monsoon_candidate": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    {
+      "name": "worldbuilding_validate_river_network",
+      "description": "Audit a river network JSON graph for downhill elevation physics, unnatural splits, magical overrides, and civilization settlement hotspots.",
+      "cli_command": "python3 tools/world_climate_cli.py river-trace --input <path>",
+      "parameters": {
+        "type": "object",
+        "required": ["input"],
+        "properties": {
+          "input": { "type": "string", "description": "Path to river network JSON file" }
+        }
+      }
+    },
+    {
+      "name": "worldbuilding_audit_world_map",
+      "description": "Audit a complete world JSON against the 9 Geography Facts (plate tectonics, rivers, climate zones, currents, rain shadows, altitude, islands, coasts, glaciers).",
+      "cli_command": "python3 tools/world_climate_cli.py validate-map --input <path>",
+      "parameters": {
+        "type": "object",
+        "required": ["input"],
+        "properties": {
+          "input": { "type": "string", "description": "Path to world config JSON file" }
+        }
+      }
+    },
+    {
+      "name": "worldbuilding_scaffold_biome_dossier",
+      "description": "Generate a story-driven Biome & Culture Dossier in Markdown covering landscape, climate variance, biomass pyramid, sensory palette, and material culture.",
+      "cli_command": "python3 tools/world_climate_cli.py biome-scaffold",
+      "parameters": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "koppen": { "type": "string", "default": "BWh" },
+          "elevation": { "type": "number", "default": 200.0 },
+          "seasons": { "type": "string", "default": "4 seasons" },
+          "water": { "type": "string", "default": "scarce" }
+        }
+      }
+    }
+  ]
+}

@@ -74,3 +74,7 @@ Write to `worldgen/biomes-results.md`: chosen method + why, the biome lookup dat
 - If-chain biome code with a gap in the ranges → unassigned tiles. Matrix/chart methods make gaps structurally impossible.
 - Voronoi without domain warp → straight artificial borders; without neighbor-cell optimization → O(all points) per pixel.
 - Biome decided independently of terrain → mountain beaches. Couple depth/scale (Method 5 does it inherently).
+
+## Related Skills
+
+- Physically grounded climate (currents, winds, Koppen) before choosing biome thresholds: [`../planetary-climate/SKILL.md`](../planetary-climate/SKILL.md).

@@ -1,0 +1,191 @@
+{
+  "krita_physical_atlas": {
+    "description": "Hypsometric and bathymetric color scale for a school-style physical atlas and Krita relief map.",
+    "bathymetry": [
+      {
+        "level": "ocean_trench",
+        "label": "Tectonic Trench",
+        "hex": "#0B2545",
+        "rgb": [
+          11,
+          37,
+          69
+        ]
+      },
+      {
+        "level": "deep_ocean",
+        "label": "Deep Ocean",
+        "hex": "#134074",
+        "rgb": [
+          19,
+          64,
+          116
+        ]
+      },
+      {
+        "level": "mid_ocean",
+        "label": "Mid-Depth Sea",
+        "hex": "#2B6CB0",
+        "rgb": [
+          43,
+          108,
+          176
+        ]
+      },
+      {
+        "level": "continental_shelf",
+        "label": "Continental Shelf (Shallow)",
+        "hex": "#90D5FF",
+        "rgb": [
+          144,
+          213,
+          255
+        ]
+      },
+      {
+        "level": "coastal_foam",
+        "label": "Coastal Shallows Halo",
+        "hex": "#D6F0FF",
+        "rgb": [
+          214,
+          240,
+          255
+        ]
+      }
+    ],
+    "hypsometry": [
+      {
+        "level": "dense_basin_forest",
+        "label": "Humid River Basin / Forest",
+        "hex": "#2D6A4F",
+        "rgb": [
+          45,
+          106,
+          79
+        ]
+      },
+      {
+        "level": "lowland_plain",
+        "label": "Lowland / Sea Level",
+        "hex": "#52B788",
+        "rgb": [
+          82,
+          183,
+          136
+        ]
+      },
+      {
+        "level": "upland_valley",
+        "label": "Upland / Transition",
+        "hex": "#95D5B2",
+        "rgb": [
+          149,
+          213,
+          178
+        ]
+      },
+      {
+        "level": "plateau_ochre",
+        "label": "Plateau / Dry Transition (Ochre)",
+        "hex": "#E9C46A",
+        "rgb": [
+          233,
+          196,
+          106
+        ]
+      },
+      {
+        "level": "foothill_orange",
+        "label": "Foothill Transition (Orange)",
+        "hex": "#F4A261",
+        "rgb": [
+          244,
+          162,
+          97
+        ]
+      },
+      {
+        "level": "mountain_clay_light",
+        "label": "Lower Mountain Slope (Light Clay)",
+        "hex": "#D97742",
+        "rgb": [
+          217,
+          119,
+          66
+        ]
+      },
+      {
+        "level": "mountain_brick_red",
+        "label": "Main Ranges (Brick Red)",
+        "hex": "#A44A3F",
+        "rgb": [
+          164,
+          74,
+          63
+        ]
+      },
+      {
+        "level": "mountain_dark_brown",
+        "label": "Classic High Ridge (Dark Brown)",
+        "hex": "#6D3B2F",
+        "rgb": [
+          109,
+          59,
+          47
+        ]
+      },
+      {
+        "level": "alpine_gray",
+        "label": "Alpine Rock / Snow Base",
+        "hex": "#CBD5E1",
+        "rgb": [
+          203,
+          213,
+          225
+        ]
+      },
+      {
+        "level": "snow_peak",
+        "label": "Snow Peak / Glacier",
+        "hex": "#F8FAFC",
+        "rgb": [
+          248,
+          250,
+          252
+        ]
+      }
+    ],
+    "accents": [
+      {
+        "level": "river_cyan",
+        "label": "River (Bright Cyan)",
+        "hex": "#00B4D8",
+        "rgb": [
+          0,
+          180,
+          216
+        ]
+      },
+      {
+        "level": "coastline_ink",
+        "label": "Coastline Outline",
+        "hex": "#1E293B",
+        "rgb": [
+          30,
+          41,
+          59
+        ]
+      },
+      {
+        "level": "relief_shadow",
+        "label": "Mountain and Basin Shadow",
+        "hex": "#0F172A",
+        "rgb": [
+          15,
+          23,
+          42
+        ]
+      }
+    ]
+  }
+}

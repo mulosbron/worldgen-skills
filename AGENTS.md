@@ -20,6 +20,9 @@ Your goal is to design and implement a complete procedural world generation syst
 | `skills/worldgen-report/SKILL.md` | Consolidating all results into the final pipeline, parameter cheat sheet, and phased build plan. | `worldgen/final-report.md` |
 | `skills/pcg-algorithms/SKILL.md` | Engine-agnostic PCG algorithms & math patterns (Godot, Unity, Unreal, GameMaker, Web/JS, C++): Spelunky random-walker chunks, MST physics dungeons, cellular automata, shader biomes/rivers, concentric infinite sectors with delta persistence, and composable weapon modifiers. | _(engine-agnostic reference alongside sites, biomes, caves, terrain, presentation)_ |
 | `skills/wfc-map-generation/SKILL.md` | Wave Function Collapse tile/village maps: ruleset designer, solver (Python / Godot 4 / Unity C#), contradiction-free validator, debug renders. | `worldgen/wfc-results.md` |
+| `skills/plate-tectonics-worlds/SKILL.md` | Tectonically grounded planets and continents: plates and boundary landforms, triple junction validator, fractal coasts, wind belts and gyres, mountain settlements, procedural planet generator (5 sub-skills, Python CLIs). | _(reference alongside analysis, terrain, biomes)_ |
+| `skills/planetary-climate/SKILL.md` | Planetary climate: rivers, seasonal ocean currents, prevailing winds, Koppen zones, biomes and ecology, map audit (6 sub-skills, `tools/world_climate_cli.py`). | _(reference alongside biomes)_ |
+| `skills/map-design-relief/SKILL.md` | Hand-made world/regional maps: 7-level workflow, hydrology and relief rules, realism validator, travel scale, port scoring, diegetic cartography, Krita atlas (6 sub-skills, Python CLIs). | _(reference alongside sites, presentation)_ |
 
 ---
 

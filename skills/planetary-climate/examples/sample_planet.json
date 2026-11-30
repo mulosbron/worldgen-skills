@@ -1,0 +1,45 @@
+{
+  "name": "Aethelgard (Sample World)",
+  "spin": "prograde",
+  "cells_per_hemisphere": 3,
+  "axial_tilt_deg": 23.5,
+  "moons": 1,
+  "tectonic_plates": [
+    { "id": "boreal_plate", "motion": "SE", "boundary_type": "convergent" },
+    { "id": "austral_plate", "motion": "NW", "boundary_type": "convergent" },
+    { "id": "pelagic_plate", "motion": "W", "boundary_type": "divergent" }
+  ],
+  "river_network": {
+    "nodes": [
+      { "id": "high_glacier", "name": "Frostpeak Glacier", "elevation_m": 2800, "type": "source" },
+      { "id": "west_spring", "name": "Windward Springs", "elevation_m": 1400, "type": "source" },
+      { "id": "twin_fork", "name": "Twin Fork Confluence", "elevation_m": 420, "type": "confluence" },
+      { "id": "golden_plain", "name": "Golden Silt Floodplain", "elevation_m": 95, "type": "floodplain" },
+      { "id": "bay_delta", "name": "Sunhaven Delta", "elevation_m": 0, "type": "delta" }
+    ],
+    "edges": [
+      { "from": "high_glacier", "to": "twin_fork" },
+      { "from": "west_spring", "to": "twin_fork" },
+      { "from": "twin_fork", "to": "golden_plain" },
+      { "from": "golden_plain", "to": "bay_delta" }
+    ]
+  },
+  "regions": [
+    { "name": "Sunhaven Rainforest", "latitude_deg": 6, "elevation_m": 120, "rain_shadow": false, "assigned_biome": "Rainforest" },
+    { "name": "Leeward Red Wastes", "latitude_deg": 22, "elevation_m": 300, "rain_shadow": true, "assigned_biome": "Hot Desert" },
+    { "name": "Skycrown Highlands", "latitude_deg": 28, "elevation_m": 1650, "rain_shadow": false, "assigned_biome": "Montane Highland" }
+  ],
+  "islands": [
+    { "name": "Cinder Arc", "origin": "volcanic" },
+    { "name": "Azure Atolls", "origin": "coral" }
+  ],
+  "coastal_features": [
+    { "name": "Ironcliff Fjords", "type": "fjord" },
+    { "name": "Sunhaven Bay", "type": "bay" },
+    { "name": "Crown Peninsula", "type": "peninsula" }
+  ],
+  "glacial_features": [
+    { "name": "Northern Rebound Flats", "type": "isostatic_rebound" },
+    { "name": "Moraine Ridge", "type": "moraine" }
+  ]
+}

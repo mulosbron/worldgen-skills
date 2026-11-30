@@ -1,0 +1,71 @@
+{
+  "parameters": {
+    "rotation": "prograde",
+    "spin_multiplier": 1.0
+  },
+  "regime_summary": "Earth-Like Rotation (0.5x - 2.0x): standard 6 main wind belts at 30° intervals.",
+  "wind_zones": [
+    {
+      "latitude_band": "0°",
+      "name": "ITCZ / Doldrums",
+      "pressure": "Low Pressure",
+      "direction": "Very weak / Calm",
+      "climate_effect": "Hot, very humid, equatorial rainforests"
+    },
+    {
+      "latitude_band": "0° - 30° (N & S)",
+      "name": "Tropical Easterlies (Trades)",
+      "pressure": "Transition",
+      "direction": "East -> West",
+      "climate_effect": "Tropical storm and hurricane corridor"
+    },
+    {
+      "latitude_band": "30° (N & S)",
+      "name": "Subtropical Ridges (Horse Latitudes)",
+      "pressure": "High Pressure",
+      "direction": "Light / Indeterminate",
+      "climate_effect": "Sinking dry air; almost no rain (major desert belt)"
+    },
+    {
+      "latitude_band": "30° - 60° (N & S)",
+      "name": "Westerlies",
+      "pressure": "Transition",
+      "direction": "West -> East",
+      "climate_effect": "Steers ocean gyres in the 40°-45° band; temperate coastal climate"
+    },
+    {
+      "latitude_band": "60° (N & S)",
+      "name": "Polar Front",
+      "pressure": "Low Pressure",
+      "direction": "Frontal / Stormy",
+      "climate_effect": "Violent collision zone of cold polar air and mild air"
+    },
+    {
+      "latitude_band": "60° - 90° (N & S)",
+      "name": "Polar Easterlies",
+      "pressure": "Polar High Pressure",
+      "direction": "East -> West",
+      "climate_effect": "Very cold and dry"
+    }
+  ],
+  "ocean_gyres": [
+    {
+      "band": "0° - 45° (Subtropical Gyre)",
+      "equatorial_flow": "East -> West (Neutral)",
+      "deflection_at_land": "Turns poleward away from the equator -> WARM CURRENT",
+      "mid_latitude_turn": "At 40°-45° the wind turns it West -> East (Neutral)",
+      "return_flow": "Hits the opposite continent and returns to the equator -> COLD CURRENT"
+    },
+    {
+      "band": "45° - 75° (Subpolar Gyre)",
+      "rotation_rule": "Rotates OPPOSITE to the 0°-45° gyre",
+      "temperature_rule": "Branch moving away from the equator = WARM, branch returning to it = COLD"
+    }
+  ],
+  "universal_rules": {
+    "warm_current": "Any current flowing from equator to pole is warm.",
+    "cold_current": "Any current flowing from pole to equator is cold.",
+    "neutral_current": "Currents flowing latitudinally along the East-West axis are neutral.",
+    "small_islands": "Small islands feel current temperature differences uniformly."
+  }
+}

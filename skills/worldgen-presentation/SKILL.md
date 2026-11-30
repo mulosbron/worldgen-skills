@@ -57,3 +57,7 @@ Write to `worldgen/presentation-results.md`: map rendering approach (sampling ra
 - Reveal radius so large that exploration dies; so small that the map never fills.
 - Darkening lower z-levels as the only depth cue → players just get lost AND it looks muddy.
 - Skipping the dev-map: tuning terrain from ground level costs 10× the iterations.
+
+## Related Skills
+
+- In-world map styles and physical relief palettes: [`../map-design-relief/SKILL.md`](../map-design-relief/SKILL.md).

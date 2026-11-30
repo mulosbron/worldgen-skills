@@ -1,6 +1,6 @@
 {
     "name":  "worldgen-skills",
     "version":  "1.0.0",
-    "description":  "Procedural world generation workflow and skills for 2D, 2.5D, and 3D terrain, noise, FastNoiseLite, FastNoise2, biomes, caves, scatter, sites, and autotiling, plus engine-agnostic PCG algorithms.",
+    "description":  "Procedural world generation workflow and skills for 2D, 2.5D, and 3D terrain, noise, FastNoiseLite, FastNoise2, biomes, caves, scatter, sites, and autotiling, plus engine-agnostic PCG algorithms, plate tectonics, planetary climate, and map design.",
     "skills":  "./skills/"
 }

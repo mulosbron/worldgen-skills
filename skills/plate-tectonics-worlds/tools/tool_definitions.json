@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "toolset_name": "tectonic-worldbuilding-tools",
+  "tools": [
+    {
+      "name": "classify_plate_boundary",
+      "description": "Returns landforms, earthquake/volcano risk, and real-world examples from the crust types (continental/oceanic) and relative motion (convergent/divergent/transform) of two plates.",
+      "script": "scripts/plate_boundary_classifier.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "crust_a": {"type": "string", "enum": ["continental", "oceanic"]},
+          "crust_b": {"type": "string", "enum": ["continental", "oceanic"]},
+          "motion": {"type": "string", "enum": ["convergent", "divergent", "transform"]}
+        },
+        "required": ["crust_a", "crust_b", "motion"]
+      }
+    },
+    {
+      "name": "validate_triple_junctions",
+      "description": "Validates a tectonic plate graph (JSON) against the triple junction rule (no X-crossings, node degree <= 3) and 2:1 equirectangular left-right wrap continuity.",
+      "script": "scripts/triple_junction_validator.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "input": {"type": "string", "description": "Path to the plate graph JSON"}
+        },
+        "required": ["input"]
+      }
+    },
+    {
+      "name": "roll_d12_tectonics",
+      "description": "Drafts plate motions, crust distribution, hotspots, and ancient tectonics (paleo-orogeny) with D12 clock or D8 compass rolls for tabletop RPGs or quick worldbuilding.",
+      "script": "scripts/d12_tectonic_roller.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "plates": {"type": "integer", "default": 12},
+          "water_ratio": {"type": "number", "default": 0.7},
+          "dice": {"type": "string", "enum": ["d12", "d8"], "default": "d12"},
+          "quadrosphere": {"type": "boolean", "default": false},
+          "seed": {"type": "integer"}
+        }
+      }
+    },
+    {
+      "name": "calculate_winds_and_gyres",
+      "description": "Calculates 30-degree wind belts and ocean gyres (warm/cold/neutral) from rotation direction (prograde/retrograde) and spin multiplier.",
+      "script": "scripts/wind_and_gyre_calculator.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "rotation": {"type": "string", "enum": ["prograde", "retrograde"], "default": "prograde"},
+          "spin_multiplier": {"type": "number", "default": 1.0}
+        }
+      }
+    },
+    {
+      "name": "generate_mountain_settlement",
+      "description": "Generates a mountain settlement from the Resource, Trade Route, or Religious/Cultural archetype with historical phase, rain shadow effect, local idiom, and an anti-environmental-determinism layer.",
+      "script": "scripts/mountain_settlement_generator.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "archetype": {"type": "string", "enum": ["resource", "trade", "religious", "random"], "default": "random"},
+          "rain_shadow": {"type": "string", "enum": ["windward", "leeward", "random"], "default": "random"},
+          "seed": {"type": "integer"}
+        }
+      }
+    },
+    {
+      "name": "generate_equirectangular_grid",
+      "description": "Generates a 2:1, 12x6 (30 degree) equirectangular map grid template (PNG) for Photoshop, Krita, and GPlates workflows.",
+      "script": "scripts/map_grid_overlay.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "width": {"type": "integer", "default": 1600},
+          "height": {"type": "integer", "default": 800},
+          "quadrosphere": {"type": "boolean", "default": false},
+          "output": {"type": "string"}
+        },
+        "required": ["output"]
+      }
+    },
+    {
+      "name": "generate_procedural_planet",
+      "description": "Generates a 4-panel planet map (PNG + JSON) with Voronoi plates (edge-constrained minor plates), multi-octave fBm continents, boundary stress mountains, rain shadow, and Whittaker biomes.",
+      "script": "scripts/procedural_planet_gen.py",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "width": {"type": "integer", "default": 640},
+          "height": {"type": "integer", "default": 320},
+          "major_plates": {"type": "integer", "default": 8},
+          "minor_plates": {"type": "integer", "default": 10},
+          "water_ratio": {"type": "number", "default": 0.7},
+          "axial_tilt": {"type": "number", "default": 23.5},
+          "solar_strength": {"type": "number", "default": 1.0},
+          "seed": {"type": "integer", "default": 42},
+          "output": {"type": "string"},
+          "meta_output": {"type": "string"}
+        },
+        "required": ["output"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    { "id": "peak_src", "name": "Skycrown Headwaters", "elevation_m": 2400, "type": "source" },
+    { "id": "east_trib", "name": "Cedar Creek", "elevation_m": 1100, "type": "source" },
+    { "id": "val_conf", "name": "Ironbridge Confluence", "elevation_m": 450, "type": "confluence" },
+    { "id": "silt_plain", "name": "Yellow Silt Floodplain", "elevation_m": 80, "type": "floodplain" },
+    { "id": "sky_citadel", "name": "Levitating Aqueduct Basin", "elevation_m": 600, "type": "lake" },
+    { "id": "sea_delta", "name": "Crescent Delta", "elevation_m": 0, "type": "delta" }
+  ],
+  "edges": [
+    { "from": "peak_src", "to": "val_conf" },
+    { "from": "east_trib", "to": "val_conf" },
+    { "from": "val_conf", "to": "silt_plain" },
+    { "from": "silt_plain", "to": "sea_delta" },
+    {
+      "from": "val_conf",
+      "to": "sky_citadel",
+      "magical_override": true,
+      "magic_reason": "Ancient gravity-obelisk pumps river water uphill to a cliffside citadel."
+    }
+  ]
+}

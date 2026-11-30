@@ -1,0 +1,38 @@
+{
+  "name": "map-design-relief",
+  "version": "1.0.0",
+  "language": "en",
+  "skills": [
+    "world-map-7-levels",
+    "hydrology-and-watersheds",
+    "tectonics-and-physical-relief",
+    "climate-rain-shadow-biomes",
+    "settlements-and-diegetic-cartography",
+    "krita-physical-atlas-workflow"
+  ],
+  "tools_schema": "tools/map_design_tools.json",
+  "scripts": [
+    "scripts/map_realism_validator.py",
+    "scripts/scale_and_travel_calculator.py",
+    "scripts/biome_and_rainshadow_engine.py",
+    "scripts/settlement_and_port_scorer.py",
+    "scripts/krita_atlas_palette_generator.py",
+    "scripts/relief_elevation_visualizer.py"
+  ],
+  "references": [
+    "references/biome_catalog_16.json",
+    "references/hypsometric_palettes.json",
+    "references/tectonics_and_relief_matrix.md",
+    "references/diegetic_cartography_archetypes.md"
+  ],
+  "templates": [
+    "templates/sample_world_spec.json",
+    "templates/worldbuilding_map_brief.md",
+    "templates/krita_layer_checklist.md"
+  ],
+  "assets": [
+    "assets/krita_physical_atlas.gpl",
+    "assets/krita_palette_reference.png",
+    "assets/sample_physical_relief_map.png"
+  ]
+}
