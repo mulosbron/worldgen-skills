@@ -1,0 +1,37 @@
+# Local work and generated output
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+node_modules/
+coverage/
+.local-assets/
+
+# Vendored payloads fetched when needed
+/libraries/com.github.majidmanzarpour.threejs-procedural-dungeon/docs/**/*.jpg
+/libraries/com.github.pablogila.tilemapdual/**/*.mp4
+/libraries/com.github.pablogila.tilemapdual/docs/**/*.gif
+/libraries/com.github.pablogila.tilemapdual/docs/**/*.jpeg
+/libraries/com.github.pablogila.tilemapdual/docs/**/*.png
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/docs/**/*.jpg
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/docs/**/*.png
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/library/worlds/world_2026-04-19T08-31-24/map/06-background.png
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/library/worlds/world_2026-04-19T17-12-41/map/06-background.png
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/server/data/mist-town.db-shm
+/libraries/com.github.tensor2023.openpixel-rpg/GeoPixel/server/data/mist-town.db-wal
+/libraries/com.github.tensor2023.openpixel-rpg/video/demo.gif
+/libraries/com.github.tensor2023.openpixel-rpg/video/mode1_demo.gif
+/libraries/com.github.tensor2023.openpixel-rpg/video/mode3_demo.gif

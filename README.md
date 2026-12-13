@@ -92,3 +92,17 @@ worldgen-skills/
     ├── planetary-climate/SKILL.md
     └── map-design-relief/SKILL.md
 ```
+
+
+## Local projects and references
+
+See [vendored projects](VENDORED.md) for upstream sources, revisions, and import details.
+
+- [godot-4-procedural-generation](libraries/com.github.gdquest-demos.godot-4-procedural-generation/) — Godot procedural generation algorithms and demos
+- [OpenPixel-RPG](libraries/com.github.tensor2023.openpixel-rpg/) — Geographic inputs for procedural pixel-art RPG worlds
+- [threejs-procedural-dungeon](libraries/com.github.majidmanzarpour.threejs-procedural-dungeon/) — Seeded Three.js dungeon generation and visualization
+- [TileMapDual](libraries/com.github.pablogila.tilemapdual/) — Godot dual-grid autotiling with square and hex grids
+
+## Local files
+
+Use `.env.example` or a skill's documented configuration as a template. Local credentials, generated output, and downloaded assets belong in ignored paths. Read the relevant skill or upstream reference for setup and download instructions.

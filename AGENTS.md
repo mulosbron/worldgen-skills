@@ -74,3 +74,17 @@ Launch a single subagent:
 - Do not skip `worldgen-analysis` on a greenfield project unless `worldgen/architecture.md` already exists.
 - Keep generation deterministic: derive all subsystem seeds from the master seed + position/sector hash rather than unseeded global RNG.
 - Do not overwrite existing game code outside `worldgen/` during planning unless the user asks for implementation in the codebase.
+
+
+## Local implementation references
+
+- Alongside [pcg-algorithms](skills/pcg-algorithms/SKILL.md), open [Godot Procedural Generation](libraries/com.github.gdquest-demos.godot-4-procedural-generation/README.md) for random walks, world maps, and infinite-world demos. Match the demo directory to the Godot major version.
+- Alongside [worldgen-sites](skills/worldgen-sites/SKILL.md), use [Dungeon Forge](libraries/com.github.majidmanzarpour.threejs-procedural-dungeon/README.md) for a seeded Three.js reference with room placement, graph construction, and corridor carving.
+- Alongside [worldgen-autotiling](skills/worldgen-autotiling/SKILL.md), see [TileMapDual](libraries/com.github.pablogila.tilemapdual/README.md) for square, isometric, and hex dual-grid examples.
+- For a world derived from geographic data, see the [OpenPixel-RPG overview](libraries/com.github.tensor2023.openpixel-rpg/README.md). Check its provider and API key requirements before selecting a mode.
+
+Keep imported projects as ordinary files in this package. Record their upstream URL and revision in [VENDORED.md](VENDORED.md), and preserve their license files.
+
+## Local files and publishing
+
+Keep credentials, caches, generated output, and downloaded assets out of commits. Before using a missing asset, follow the source and revision recorded in the skill or package documentation. Store downloads in the documented ignored location.
