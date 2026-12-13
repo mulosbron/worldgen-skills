@@ -22,10 +22,10 @@ import time
 from collections import Counter
 
 from village import DETAILS, SPOTS, details, layout
-from wfc import DIRS
+from wfc import DIRS, WFC
 
 
-def test_layout_200_seeds() -> dict[str, int]:
+def _run_layout_200_seeds() -> dict[str, int]:
     w, h = 8, 6
     total_houses = 0
     total_contradictions = 0
@@ -83,7 +83,7 @@ def test_layout_200_seeds() -> dict[str, int]:
     }
 
 
-def test_details_12_seeds() -> dict[str, int]:
+def _run_details_12_seeds() -> dict[str, int]:
     w_lay, h_lay = 8, 6
     counts: Counter[str] = Counter()
     min_fence_run = 10**9
@@ -168,10 +168,28 @@ def test_details_12_seeds() -> dict[str, int]:
     }
 
 
+def test_layout_200_seeds() -> None:
+    stats = _run_layout_200_seeds()
+    assert stats["contradictions"] == 0
+    assert stats["houses"] > 0
+
+
+def test_details_12_seeds() -> None:
+    stats = _run_details_12_seeds()
+    assert stats["seeds"] == 12
+
+
+def test_collapse_empty_domain_returns_false() -> None:
+    solver = WFC()
+    solver.setup(2, 2, [{"sockets": ["A", "A", "A", "A"], "weight": 1.0}], [("A", "A")], seed=1)
+    solver.ban(0, 0)
+    assert solver.collapse(0) is False
+
+
 def main() -> None:
     t0 = time.perf_counter()
-    lay_stats = test_layout_200_seeds()
-    det_stats = test_details_12_seeds()
+    lay_stats = _run_layout_200_seeds()
+    det_stats = _run_details_12_seeds()
     elapsed = time.perf_counter() - t0
     print(f"ALL TESTS PASSED in {elapsed:.3f}s")
     print("Layout (200 seeds):", lay_stats)

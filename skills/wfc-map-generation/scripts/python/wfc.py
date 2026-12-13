@@ -182,6 +182,8 @@ class WFC:
         n_mods = len(self.modules)
         if m < 0:
             dom = self.domain[cell]
+            if dom == 0:
+                return False
             ws = self.weights[cell]
             total = 0.0
             for i in range(n_mods):
@@ -194,6 +196,8 @@ class WFC:
                     r -= ws[i]
                     if r < 0.0:
                         break
+        if m < 0:
+            return False
 
         self.domain[cell] = 1 << m
         self._entropy[cell] = 0.0
